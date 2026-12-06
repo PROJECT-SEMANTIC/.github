@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PROJECT-SEMANTIC/.github/main/design/logo/semantic-wordmark-on-dark.svg">
-    <img src="https://raw.githubusercontent.com/PROJECT-SEMANTIC/.github/main/design/logo/semantic-wordmark.svg" alt="SEMANTIC" width="420">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SNSF-SEMANTIC/.github/main/design/logo/semantic-wordmark-on-dark.svg">
+    <img src="https://raw.githubusercontent.com/SNSF-SEMANTIC/.github/main/design/logo/semantic-wordmark.svg" alt="SEMANTIC" width="420">
   </picture>
 </p>
 
@@ -20,7 +20,7 @@ The name comes from the Greek *sēmantikós*, "having meaning": the platform giv
 | **Co-applicants** | Michela Papandrea, Angela Pasqualotto (SUPSI) |
 
 > [!NOTE]
-> The platform is in active development. Its source code is not public yet; the first open-source release is planned within the project. This page and the [design language](https://github.com/PROJECT-SEMANTIC/.github/tree/main/design) are public.
+> The platform is in active development. Its source code is not public yet; the first open-source release is planned within the project. This page and the [design language](https://github.com/SNSF-SEMANTIC/.github/tree/main/design) are public.
 
 ## Why SEMANTIC
 
@@ -34,8 +34,8 @@ Behavioural observation in therapy and clinical research still relies mostly on 
 - The **Practitioner** reviews every sêmata on a timeline and accepts, corrects, rejects or adds it. Corrections go back to the SEMANTIC Engine.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PROJECT-SEMANTIC/.github/main/design/images/timeline-dark.svg">
-  <img src="https://raw.githubusercontent.com/PROJECT-SEMANTIC/.github/main/design/images/timeline-light.svg" alt="Review timeline: sêmata on top as thick bars, sêma below as thin bars, each coloured by who acted: the Subject, a caregiver, an object, or their mix" width="720">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SNSF-SEMANTIC/.github/main/design/images/timeline-dark.svg">
+  <img src="https://raw.githubusercontent.com/SNSF-SEMANTIC/.github/main/design/images/timeline-light.svg" alt="Review timeline: sêmata on top as thick bars, sêma below as thin bars, each coloured by who acted: the Subject, a caregiver, an object, or their mix" width="720">
 </picture>
 
 Colour says who acted: the child observed (yellow), a caregiver (blue), an object (red), and the mix of their colours when they act together.
@@ -43,8 +43,8 @@ Colour says who acted: the child observed (yellow), a caregiver (blue), an objec
 ## Architecture
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PROJECT-SEMANTIC/.github/main/profile/images/architecture-dark.svg">
-  <img src="https://raw.githubusercontent.com/PROJECT-SEMANTIC/.github/main/profile/images/architecture-light.svg" alt="SEMANTIC architecture: in the Room, Nodes, the Controller and the Clock Node record; after the Session the files reach the Workstation, where the Harmonizer, the SEMs, the SEMANTIC Engine and the Practitioner Interface process and validate them, with Planning and Governance across all layers; only anonymised Exports leave, forming FAIR Datasets" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SNSF-SEMANTIC/.github/main/profile/images/architecture-dark.svg">
+  <img src="https://raw.githubusercontent.com/SNSF-SEMANTIC/.github/main/profile/images/architecture-light.svg" alt="SEMANTIC architecture: in the Room, Nodes, the Controller and the Clock Node record; after the Session the files reach the Workstation, where the Harmonizer, the SEMs, the SEMANTIC Engine and the Practitioner Interface process and validate them, with Planning and Governance across all layers; only anonymised Exports leave, forming FAIR Datasets" width="900">
 </picture>
 
 | Layer | What it does |
@@ -95,7 +95,7 @@ Modalities in the first version: video, audio and inertial. Physiological signal
 
 ## Design language
 
-Colours, type, logo and components for everything SEMANTIC makes, in light and dark theme: [`design/`](https://github.com/PROJECT-SEMANTIC/.github/tree/main/design).
+Colours, type, logo and components for everything SEMANTIC makes, in light and dark theme: [`design/`](https://github.com/SNSF-SEMANTIC/.github/tree/main/design).
 
 ---
 
