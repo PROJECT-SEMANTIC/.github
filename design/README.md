@@ -1,9 +1,10 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="logo/semantic-wordmark-on-dark.svg">
-    <img src="logo/semantic-wordmark.svg" alt="SEMANTIC" width="420">
-  </picture>
-</p>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr>
+<td><img src="logo/semantic-wordmark.svg" alt="SEMANTIC wordmark, light theme" width="380"></td>
+<td><img src="logo/semantic-wordmark-on-dark.svg" alt="SEMANTIC wordmark, dark theme" width="380"></td>
+</tr>
+</table>
 
 # SEMANTIC design language
 
@@ -17,7 +18,7 @@ This folder holds the reference and the files to use it:
 | [`tokens.css`](tokens.css) | The same tokens as CSS custom properties, with the dark theme and the type classes |
 | [`semantic.css`](semantic.css) | Base components: button, status badge, step chip, identity tag, Review timeline |
 | [`logo/`](logo) | Wordmark and mark, as vector files with outlined letters |
-| [`images/`](images) | The diagrams shown on this page |
+| [`images/`](images) | The diagrams shown on this page, each in a light and a dark version |
 
 Version 1, December 2026.
 
@@ -68,7 +69,13 @@ Buttons, chips and focus rings are ink. Never use pure white or pure black.
 
 The three kinds of actor are the three painter's primaries, in muted tones. When actors act together, the bar takes the mix of their colours.
 
-<p align="center"><img src="images/painter-model.svg" alt="Painter's model: Subject ochre, caregiver blue, Object brick; Subject with caregiver is olive, Subject with Object is terra, caregiver with Object is plum, all three together is ink" width="720"></p>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr>
+<td><img src="images/painter-model-light.svg" alt="Painter's model, light theme" width="420"></td>
+<td><img src="images/painter-model-dark.svg" alt="Painter's model, dark theme" width="420"></td>
+</tr>
+</table>
 
 | Actor or interaction | Token | Light | Dark |
 |---|---|---|---|
@@ -82,10 +89,13 @@ The three kinds of actor are the three painter's primaries, in muted tones. When
 | caregiver + Object | `mix-caregiver-object` | `#7A4E73` plum | `#CFAAC8` |
 | All three | `mix-all` | `#463A35` ink brown | `#CDBFB4` |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/actors-dark.svg">
-  <img src="images/actors-light.svg" alt="Swatches of the five actors and four interactions" width="720">
-</picture>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr>
+<td><img src="images/actors-light.svg" alt="Actor and interaction colours, light theme" width="420"></td>
+<td><img src="images/actors-dark.svg" alt="Actor and interaction colours, dark theme" width="420"></td>
+</tr>
+</table>
 
 - The three caregivers are blues of equal weight. They are close by design, so the label always says which one.
 - sêmata follow the same rule: joint attention involves the Subject, a caregiver and an Object, so its bar is `mix-all`.
@@ -106,7 +116,13 @@ States never use hue, so they never collide with actors.
 
 Twelve hues of the standard colour wheel, toned down to the same lightness and saturation, each with a 50 to 900 ramp (`<hue>-<step>`) and the `id-<hue>` and `id-<hue>-tint` tokens. The actors and interactions use eight of them; Moss, Sage, Heather and Clay rose are free for concepts in decks and charts, always with a legend.
 
-<p align="center"><img src="images/identity-wheel.svg" alt="Twelve muted hues with ramps from 50 to 900: Brick, Moss, Ink blue, Teal, Plum, Ochre, Terra, Olive, Sage, Slate, Heather, Clay rose" width="720"></p>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr>
+<td><img src="images/identity-wheel-light.svg" alt="Identity wheel, light theme" width="420"></td>
+<td><img src="images/identity-wheel-dark.svg" alt="Identity wheel, dark theme" width="420"></td>
+</tr>
+</table>
 
 | Tier | Hues |
 |---|---|
@@ -122,10 +138,13 @@ Twelve hues of the standard colour wheel, toned down to the same lightness and s
 
 ## The Review timeline
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/timeline-dark.svg">
-  <img src="images/timeline-light.svg" alt="Review timeline: sêmata rows on top as thick bars, sêma rows below as thin bars, each coloured by its actor or mix" width="720">
-</picture>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr>
+<td><img src="images/timeline-light.svg" alt="Review timeline, light theme" width="420"></td>
+<td><img src="images/timeline-dark.svg" alt="Review timeline, dark theme" width="420"></td>
+</tr>
+</table>
 
 - sêmata rows on top (16px bars), sêma rows below (6px bars, centred).
 - Every bar takes its actor's colour, or the mix for an interaction.
